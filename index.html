@@ -122,10 +122,27 @@ td.up{color:#4c7a0a;font-weight:700}
 .shots img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);margin-bottom:12px;break-inside:avoid;background:#fff}
 .kpis{grid-template-columns:repeat(4,1fr)}
 @media (max-width:820px){.shots{columns:1}table.big{display:block;overflow-x:auto;white-space:normal}table.big td,table.big th{min-width:120px}.kpis{grid-template-columns:repeat(2,1fr)}.bar{grid-template-columns:80px 1fr 40px}table.t{font-size:13px}.srow{grid-template-columns:1fr}}
+
+.trend .tstat{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:baseline;border-top:1px solid var(--line);padding:9px 0;font-size:13.8px}
+.trend .tstat b{font-size:17px;color:#4c7a0a}
+.pyr-wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center;margin-top:24px}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:6px}
+.pyr .lv{border-radius:10px;padding:10px 14px;text-align:center;font-size:13px;color:#33401a;background:#c4f53a}
+.pyr .lv b{display:block;font-size:15.5px;color:#0e1211}
+.pyr .t1{width:46%;background:#5f7f0c;color:#eef7d6}.pyr .t1 b{color:#fff}
+.pyr .t2{width:60%;background:#8fbf1f}
+.pyr .t3{width:76%;background:#b4e52f}
+.pyr .t4{width:90%;background:#d8f77f}
+.pyr .t5{width:100%;background:#e6e9e3;color:#7b8580}.pyr .t5 b{color:#7b8580}
+.pyr .cut{width:100%;border-top:2px dashed #5f7f0c;font-size:12.5px;font-weight:700;color:#5f7f0c;text-align:center;padding-top:4px}
+.pyr-note{font-size:14.5px}
+.pain ul{padding-left:18px;font-size:14.2px;margin-top:6px}.pain li{margin:4px 0}
+.ans{margin-top:10px;font-size:14px;background:#f4fbe1;border-radius:10px;padding:8px 12px;color:#26330b}
+@media (max-width:820px){.pyr-wrap{grid-template-columns:1fr}.trend .tstat{grid-template-columns:1fr;gap:2px}.pyr .t1{width:70%}.pyr .t2{width:78%}.pyr .t3{width:86%}.pyr .t4{width:94%}}
 </style></head><body>
 <nav class="nav"><div class="wrap">
 <span class="logo">Hey<span>go</span></span>
-<a href="#size">全球规模</a><a href="#tiers">分层结构</a><a href="#target">目标用户</a><a href="#needs">需求分析</a><a href="#data">使用数据</a><a href="#voice">调研与反馈</a>
+<a href="#size">全球规模</a><a href="#trends">两个趋势</a><a href="#target">目标用户</a><a href="#needs">需求与痛点</a><a href="#data">用户效果</a><a href="#voice">调研与反馈</a>
 </div></nav>
 
 <header class="hero"><div class="wrap" style="grid-template-columns:1fr">
@@ -183,109 +200,108 @@ td.up{color:#4c7a0a;font-weight:700}
  </div>
 </div></section>
 
-<section id="tiers" style="padding-top:44px"><div class="wrap">
- <div class="sno">02 · SEGMENTS</div>
- <h2>分层结构</h2>
- <p class="intro">按投入程度看，滑雪人群是一个漏斗；按技术水平看，中级是最大的一层，也是最容易卡住的一层。</p>
+<section id="trends" style="padding-top:44px"><div class="wrap">
+ <div class="sno">02 · TWO TRENDS</div>
+ <h2>两个正在发生的趋势</h2>
+ <p class="intro">滑雪人群的漏斗在两头同时变化：最上游入坑的人越来越多；过去三四年入坑的人，正在加速从初级走向中级、进阶和高阶。</p>
  <div class="grid2" style="margin-top:24px">
-  <div class="card">
-   <h3>按投入程度：从「滑过」到「每季都滑」</h3>
-   <div class="funnel">
-    <div style="width:100%"><b>1.5 亿</b>近 4 年滑过雪的人</div>
-    <div style="width:84%"><b>6,000 万 – 7,000 万</b>每个雪季真正上雪的活跃滑雪者</div>
-    <div style="width:66%"><b>约 3,000 万</b>美国冰雪运动参与者（其中单板 981 万）</div>
-    <div style="width:50%;background:#c4f53a;color:#0e1211"><b>Heygo 首批目标</b>会换刃、每季多次上雪、想进阶的单板滑手</div>
-   </div>
-   <p style="font-size:13.5px;margin-top:10px">中国每位滑雪者年均只有 0.53 个滑雪日，瑞士是 4.88 个。中国目前一次性体验者多，把体验者变成每季都滑的人，是中国市场最大的空间。</p>
+  <div class="card trend">
+   <div class="k">TREND 01 · 入口在扩大</div>
+   <h3>每年新入坑的滑雪者越来越多</h3>
+   <p>漏斗最上游，从「没滑过」变成「初学者」的人数在持续提高。</p>
+   <div class="tstat"><b>+3,000 万–4,000 万</b><span>全球滑雪人群 2009 年以来的净增量，总量达到约 1.5 亿</span></div>
+   <div class="tstat"><b>3.99 亿人次</b><span>2024/25 雪季全球滑雪人次，25 年来最高，超过 2018/19 的 3.92 亿</span></div>
+   <div class="tstat"><b>780 万 → 981 万</b><span>美国单板参与者 2018/19 到 2023/24 增长 26%；2023/24 一季就有 160 万新单板滑手</span></div>
+   <div class="tstat"><b>80 万 → 1,375 万</b><span>中国单板独立用户 2015 到 2023 年增长 16 倍，年复合增速约 35%，全球最快</span></div>
+   <div class="tstat"><b>2,308 万 → 2,605 万</b><span>中国滑雪人次 2023/24 到 2024/25 增长 12.9%；室内雪场贡献约两成人次，让入坑不再受季节和地域限制</span></div>
   </div>
-  <div class="card">
-   <h3>按技术水平：单板滑手自评（美国）</h3>
-   <div class="stack">
-    <div class="srow"><span>全部单板滑手</span><div class="sbar"><i style="width:20.1%;background:#dfe4dc">初学</i><i style="width:24.2%;background:#c9d7b0">新手</i><i style="width:37.5%;background:#c4f53a">中级</i><i style="width:12.8%;background:#7fa51c;color:#fff"></i><i style="width:5.4%;background:#3d520a"></i></div></div>
-    <div class="srow"><span>当季新手</span><div class="sbar"><i style="width:27.4%;background:#dfe4dc">初学</i><i style="width:19.4%;background:#c9d7b0">新手</i><i style="width:40.3%;background:#c4f53a">中级</i><i style="width:11.3%;background:#7fa51c"></i><i style="width:1.6%;background:#3d520a"></i></div></div>
-   </div>
-   <table class="t" style="margin-top:12px">
-    <tr><th>水平</th><th>全部单板滑手</th><th>当季新手</th></tr>
-    <tr><td>初学 Beginner</td><td>20.1%</td><td>27.4%</td></tr>
-    <tr><td>新手 Novice</td><td>24.2%</td><td>19.4%</td></tr>
-    <tr><td><b>中级 Intermediate</b></td><td><b>37.5%</b></td><td><b>40.3%</b></td></tr>
-    <tr><td>高级 Advanced</td><td>12.8%</td><td>11.3%</td></tr>
-    <tr><td>专家 Expert</td><td>5.4%</td><td>1.6%</td></tr>
-   </table>
-   <p style="font-size:13.5px;margin-top:10px">很多新手第一季就进入中级，但从中级到高级的人很少：中级占 37.5%，高级和专家合计只有 18%。</p>
+  <div class="card trend">
+   <div class="k">TREND 02 · 进阶在加速</div>
+   <h3>已经入坑的人，正加速从初级走向中高级</h3>
+   <p>冬奥前后入坑的这批滑手已进入第三、第四个雪季，滑得更多、更想滑得更好，「初级 → 中级 → 进阶」的转化在提速。</p>
+   <div class="tstat"><b>40.3%</b><span>美国当季新单板滑手第一季结束就自评为中级，高于全体单板滑手的 37.5%：新人升级比老一代更快</span></div>
+   <div class="tstat"><b>7.7 → 8.4 天</b><span>美国单板滑手人均每季滑雪天数（2017/18 到 2023/24），单板是所有雪上项目里滑得最多的人群</span></div>
+   <div class="tstat"><b>27.9%</b><span>美国单板滑手每季滑 7 天以上，比上一季的 26.8% 更高；滑得越多，越需要技术提升</span></div>
+   <div class="tstat"><b>全年可练</b><span>中国 66 家以上室内雪场把练习从「每年一季」变成「全年可练」，进阶周期大幅缩短</span></div>
+   <div class="tstat"><b>950 亿次</b><span>抖音单板相关视频播放量；小红书单板笔记超 260 万篇。教学内容爆发，用户对「技术」的认知和要求快速提高</span></div>
   </div>
+ </div>
+ <div class="card" style="margin-top:18px;background:#0e1211;color:#d7ded9;border-color:#0e1211">
+  <p style="color:#e5ebe7">两个趋势叠加的结果：<b style="color:#c4f53a">会换刃、想进步的中间层快速变厚。</b>他们已经买了装备、办了季卡，正在从「能滑下来」走向「滑得漂亮」，这正是 Heygo 的目标用户。</p>
  </div>
 </div></section>
 
 <section id="target" style="padding-top:44px"><div class="wrap">
  <div class="sno">03 · TARGET USERS</div>
- <h2>Heygo 的目标用户</h2>
- <p class="intro">Heygo 不从零基础教起，先服务「已经会滑、想滑得更好」的人：能连续换刃、在搓雪和走刃之间卡住的单板滑手，以及带学员的教练和俱乐部。同一套硬件 2027 年初支持双板，进入更大的双板市场。</p>
- <table class="t big" style="margin-top:20px">
-  <tr><th style="width:17%">人群</th><th style="width:25%">典型状态</th><th style="width:30%">最痛的问题</th><th>Heygo 给什么</th></tr>
-  <tr><td><b>换刃期新手</b><br><span class="s">雪龄 10 到 30 天</span></td><td>能落叶飘、刚学会连续换刃，常一个人滑</td><td>没人拍视频，看不见自己的动作；不知道是哪里错</td><td>每趟弯型图和一句话建议；语音提醒「这趟比上一趟好」</td></tr>
-  <tr class="hl"><td><b>进阶滑手（核心）</b><br><span class="s">1 到 3 个雪季</span></td><td>搓雪小回转稳定，想练走刃、刻滑</td><td>进入平台期，私教一小时数百元到上千元，课后没人跟踪</td><td>逐弯立刃、换刃时机、前后脚受力；每趟只给一个最该练的点，配训练目标</td></tr>
-  <tr><td><b>高阶 / 刻滑玩家</b><br><span class="s">3 年以上</span></td><td>追求立刃角、G 力和弯型对称</td><td>细节靠体感，前后刃不对称等问题多年没意识到</td><td>100+ 数据维度、Heygo IQ 评分、高光时刻，和自己、和雪友比</td></tr>
-  <tr><td><b>教练 / 俱乐部</b><br><span class="s">B 端伙伴</span></td><td>带学员上课、办活动</td><td>肉眼看不到受力和立刃，课后效果难量化</td><td>学员课后自己滑也有数据；教练用报告讲解，课程效果可量化</td></tr>
+ <h2>分层结构与 Heygo 的目标用户</h2>
+ <p class="intro">Heygo 的目标用户是<b>会换刃之后的所有滑手</b>：业余爱好者、进阶滑手、高阶滑手，一直到金字塔顶尖的专业滑手和教练。还在推坡、落叶飘、没学会换刃的新手不是目标用户；除了这个阶段，都是 Heygo 的用户。</p>
+ <div class="pyr-wrap">
+  <div class="pyr">
+   <div class="lv t1"><b>顶尖滑手 / 教练 / 考官</b><span>追求极致：立刃角、G 力、弯型对称，用数据带学员</span></div>
+   <div class="lv t2"><b>高阶滑手</b><span>刻滑、走刃熟练，追求细节和稳定</span></div>
+   <div class="lv t3"><b>进阶滑手</b><span>搓雪稳定，正在练走刃、刻滑，最容易卡在平台期</span></div>
+   <div class="lv t4"><b>业余爱好者</b><span>刚学会连续换刃，每季多次上雪，想滑得更好</span></div>
+   <div class="cut">换刃 ▲ Heygo 目标用户从这里开始</div>
+   <div class="lv t5"><b>新手</b><span>推坡、落叶飘，还不会换刃：不是目标用户</span></div>
+  </div>
+  <div class="pyr-note">
+   <p>SIA 美国单板滑手自评结构：初学 20.1%、新手 24.2%、中级 37.5%、高级 12.8%、专家 5.4%。中级是最大的一层，入坑第一季就有四成新人进入中级。</p>
+   <p style="margin-top:10px">Heygo 覆盖换刃之后的整个金字塔：底部人数最多，带来规模；中部最痛，带来转化；顶部最专业，带来口碑和标准。</p>
+  </div>
+ </div>
+ <table class="t big" style="margin-top:22px">
+  <tr><th style="width:18%">人群</th><th style="width:26%">典型状态</th><th style="width:28%">最想要什么</th><th>Heygo 给什么</th></tr>
+  <tr><td><b>业余爱好者</b><br><span class="s">会连续换刃</span></td><td>能稳定换刃下雪道，常一个人或和朋友滑</td><td>知道自己滑得对不对，每次上雪都有进步感</td><td>每趟 Heygo IQ 评分、弯型图和一句话建议；滑行中语音陪伴</td></tr>
+  <tr class="hl"><td><b>进阶滑手</b><br><span class="s">搓雪 → 走刃 / 刻滑</span></td><td>搓雪小回转稳定，想练走刃、刻滑</td><td>突破平台期，知道下一趟具体练什么</td><td>逐弯立刃、换刃时机、前后脚受力；每趟只给一个最该练的点，配训练目标</td></tr>
+  <tr><td><b>高阶滑手</b><br><span class="s">刻滑玩家</span></td><td>追求立刃角、G 力和弯型对称</td><td>量化细节，看见多年没意识到的问题</td><td>100+ 数据维度、前后刃对比、高光时刻，和自己、和雪友比</td></tr>
+  <tr><td><b>顶尖滑手 / 教练</b><br><span class="s">金字塔顶端</span></td><td>带学员、做内容、参加比赛</td><td>客观数据支撑教学和训练</td><td>学员课后自己滑也有数据，教练用报告讲解，课程效果可量化</td></tr>
  </table>
 </div></section>
 
 <section id="needs" style="padding-top:44px"><div class="wrap">
- <div class="sno">04 · NEEDS</div>
- <h2>目标用户需求分析</h2>
+ <div class="sno">04 · PAIN POINTS</div>
+ <h2>用户需求与痛点：花钱难学艺，自学风险高，进步无方向</h2>
+ <p class="intro">会换刃以后，滑手的学习方式基本只剩两种：花大价钱请教练，或者靠感觉自己练。两条路都有明显的断点。</p>
  <div class="grid2" style="margin-top:22px">
-  <div class="card"><div class="k">01 · 教练贵、少、约不上</div><h3>反馈只在课上有</h3><p>一节私教课就是千元级：Whistler 全天私教 1,332 到 1,618 加元，Jackson Hole 1,250 到 1,435 美元；国内用户反馈私教约 600 元每小时。大多数时候滑手自己练，没人告诉他滑得对不对。</p><p class="q">「I could spend 300–400 on an app I can use every day vs 1,500 on one private lesson.」海外用户 Dean Elis</p></div>
-  <div class="card"><div class="k">02 · 平台期</div><h3>会换刃以后，不知道下一步练什么</h3><p>中级是最大的一层，也是最难往上走的一层。朋友会说客套话，教练靠肉眼，看不到立刃角、前后脚受力、换刃时机。</p><p class="q">「朋友会说客套话，教练会鼓励你，但是 Heygo 的数据不会骗我。」S1 雪友群用户</p></div>
-  <div class="card"><div class="k">03 · 看不见自己</div><h3>一个人滑，没人拍视频</h3><p>滑雪时看不到自己的动作，回看视频要人帮拍，还看不出受力。用户需要一个不依赖别人、每趟都在的记录和复盘。</p><p class="q">「你平常如果喜欢一个人滑雪的话，你一定要找个人帮你拍视频。」雪龄 14 天的自学新手</p></div>
-  <div class="card"><div class="k">04 · 留存</div><h3>没有进步感，就不再回来</h3><p>美国新手转化率长期只有 15% 到 19%，八成首次体验者不再回来；中国一次性体验者多。进步看得见、每趟有目标，是让人一季季回来的关键，也是滑雪产业最需要的工具。</p><p class="q">「我这一趟是多少分？下一趟就想进步，有一个打怪升级的感受。」一年雪龄用户</p></div>
+  <div class="card pain"><div class="k">01 · 没有量化的数据</div><h3>进步只能靠「感觉」</h3>
+   <ul><li><b>进步难量化：</b>传统方式只能凭感觉判断技术有没有提升，没有科学指标追踪长期进步。</li><li><b>数据割裂：</b>运动手表、滑雪记录 App 只记录速度、距离、轨迹，解析不了转弯质量、立刃角、压力分配这些技术细节。</li><li>89% 的单板用户缺乏量化训练工具，仍依赖教练的主观评估。</li></ul>
+   <p class="ans"><b>Heygo：</b>双脚传感器把每一趟拆到每一个弯，输出 100+ 数据维度和 Heygo IQ 评分，进步看得见。</p></div>
+  <div class="card pain"><div class="k">02 · 自己练的时候看不到问题</div><h3>动作盲区难自查</h3>
+   <ul><li>滑雪动作复杂、速度快、变化快，自己感知不到重心偏移、立刃不足这类细微错误。</li><li>肉眼和视频回看很难精准定位问题；滑手常陷入「自我感觉良好，但动作已经变形」。</li><li>一个人滑没人拍视频，就连看都看不到。</li></ul>
+   <p class="ans"><b>Heygo：</b>自动识别甩板尾、缺少上半弧、换刃犹豫、立刃不稳定等问题，分前刃、后刃统计，一趟只指出最该练的一个点。</p></div>
+  <div class="card pain"><div class="k">03 · 没有陪伴式的个性化方案</div><h3>课后练习断层，学完即忘</h3>
+   <ul><li><b>缺乏个性化指导：</b>通用教学和视频适配不了每个人的水平和滑行风格。</li><li><b>课后练习断层：</b>多数人只在入门或卡住时请教练，之后凭记忆和感觉练，错误动作越积越多，变成肌肉记忆，纠正成本极高。</li><li>70% 的单板用户在教练课后 3 个月内技术没有明显进步，逐渐失去热情。</li></ul>
+   <p class="ans"><b>Heygo：</b>AI 陪伴搭子记住你的每一趟和习惯，按你的水平推荐训练目标，滑前给要点、滑后给反馈，练成为止。</p></div>
+  <div class="card pain"><div class="k">04 · 进步没有实时反馈</div><h3>滑完才知道，下一趟又忘了</h3>
+   <ul><li><b>反馈滞后：</b>要滑完全程再看视频复盘，无法在雪道上即时修正动作，学习效率低。</li><li>「重心靠前」「早点立刃」这样的话很难落到下一趟的动作上。</li><li>没有即时的正反馈，练习容易枯燥，越练越没动力。</li></ul>
+   <p class="ans"><b>Heygo：</b>滑行中耳机里实时语音提醒，停下来就能看到这趟的分数和问题，下一趟马上验证有没有改好。</p></div>
+  <div class="card pain"><div class="k">05 · 教练贵，且依赖主观评估</div><h3>花钱难学艺</h3>
+   <ul><li><b>费用贵：</b>国内教练均价约 500 到 2,000 元每小时，4 天课程可能破万；90% 的滑雪者负担不起长期带教。</li><li><b>标准不一：</b>教学依赖经验，不同教练对同一个问题的解法可能相反，学员困惑，甚至养成难纠正的错误习惯。</li><li><b>质量参差：</b>缺乏统一认证，多数教练只会教基础动作，技术问题定位能力不足。</li></ul>
+   <p class="ans"><b>Heygo：</b>和国际考官、教练共建评价标准，用同一把尺子量每一个弯；不替代教练，而是让教练看得更清楚、学员课后继续进步。</p></div>
+  <div class="card pain"><div class="k">06 · 学习曲线陡，安全无预警</div><h3>自学风险高</h3>
+   <ul><li>单板对平衡和协调要求极高，失误容易频繁摔倒受伤，打击信心。</li><li>长期错误动作会加重膝盖等部位负担；滑行中动作失控、卡刃时，传统设备无法预警。</li></ul>
+   <p class="ans"><b>Heygo：</b>摔倒检测与语音关怀；通过动作数据发现长期错误发力，及早纠正。</p></div>
  </div>
  <div class="card" style="margin-top:18px;background:#0e1211;color:#d7ded9;border-color:#0e1211">
-  <div class="k" style="color:#c4f53a">付费意愿与数据习惯</div>
-  <p style="margin-top:6px">滑雪本身就是高消费运动：一套装备、一张季卡、一节私教都在千元级别，滑手愿意为「进步」付费。新一代滑手已经习惯用 App 记录滑行：滑雪记录 App Slopes 累计下载超过 650 万次，并在 2026 年 11 月与 Insta360 打通，把 GPS 数据叠加到 X6 视频上。这类工具记录的是速度和轨迹；Heygo 记录的是脚下每一个弯的动作和受力，正好补上「技术」这一层。</p>
+  <div class="k" style="color:#c4f53a">付费意愿</div>
+  <p style="margin-top:6px">滑雪是高消费运动：单板用户年均装备支出 8,000 到 15,000 元，一节私教就是千元级（Whistler 全天私教 1,332 到 1,618 加元，Jackson Hole 1,250 到 1,435 美元）。Heygo 一套的价格约等于一到两节私教课，却能每一趟都陪着滑。新一代滑手也已习惯用 App 记录滑行：Slopes 累计下载超过 650 万，2026 年 11 月与 Insta360 打通，把 GPS 数据叠加到 X6 视频上。这类工具记录速度和轨迹，Heygo 补上「技术」这一层。</p>
  </div>
 </div></section>
 
 <section id="data" class="dark"><div class="wrap">
- <div class="sno">05 · USAGE DATA</div>
- <h2>当前用户数据</h2>
- <p class="intro">数据取自中国区和国际区正式环境，时间 2026 年 3 月至 12 月 4 日（含内测期与团队账号）。S1 于 10 月 20 日全面开售，北半球雪季刚开始。</p>
+ <div class="sno">05 · RESULTS</div>
+ <h2>用户效果与口碑</h2>
+ <p class="intro">S1 于 2026 年 10 月全球开售，已售出 1,000 多套，覆盖京东、天猫、小红书和海外官网，用户来自中国、日本、新西兰、北美等地。</p>
  <div class="kpis" style="margin-top:20px">
-  <div class="kpi"><b class="num">809</b><span>注册账号（中国区 418 + 国际区 391）</span></div>
-  <div class="kpi"><b class="num">423</b><span>有真实滑行记录的滑手</span></div>
-  <div class="kpi"><b class="num">11,676</b><span>趟滑行，1,708 个滑雪日</span></div>
-  <div class="kpi"><b class="num">48 万</b><span>个被逐一分析的弯</span></div>
-  <div class="kpi"><b class="num">3.9 万</b><span>条和 AI 陪伴搭子的对话消息</span></div>
-  <div class="kpi"><b class="num">140</b><span>位滑手已滑满 20 趟以上</span></div>
-  <div class="kpi"><b class="num">68%</b><span>多日用户的 Heygo IQ 比第一天更高</span></div>
-  <div class="kpi"><b class="num">+5.4</b><span>首个到最近滑雪日的平均 IQ 提升</span></div>
+  <div class="kpi"><b class="num">1,000+</b><span>套 S1 已售出</span></div>
+  <div class="kpi"><b class="num">68%</b><span>持续使用的用户 Heygo IQ 提升</span></div>
+  <div class="kpi"><b class="num">+22 分</b><span>单日最快提升（72 → 94，按 AI 建议调整换刃时机）</span></div>
+  <div class="kpi"><b class="num">160+</b><span>条用户和教练的真实好评原话</span></div>
  </div>
- <div class="grid2" style="margin-top:26px">
-  <div class="card">
-   <h3>用户自报水平</h3>
-   <p style="font-size:13px;color:#aab4af">398 位填写了水平的滑手</p>
-   <div class="bars d">
-    <div class="bar"><span>初级</span><i style="width:40%"></i><b>19%</b></div>
-    <div class="bar"><span>中级</span><i style="width:100%"></i><b>48%</b></div>
-    <div class="bar"><span>高级</span><i style="width:44%"></i><b>21%</b></div>
-    <div class="bar"><span>专家</span><i style="width:26%"></i><b>12%</b></div>
-   </div>
-   <p style="font-size:13.5px;margin-top:10px">中级用户近一半，和目标人群设定一致。</p>
-  </div>
-  <div class="card">
-   <h3>Heygo IQ 实测分布</h3>
-   <p style="font-size:13px;color:#aab4af">359 位滑满 3 趟的滑手，取各自较好水平（P90）；满分 200</p>
-   <div class="bars d">
-    <div class="bar"><span>100 以下</span><i style="width:55%"></i><b>25%</b></div>
-    <div class="bar"><span>100 – 125</span><i style="width:100%"></i><b>46%</b></div>
-    <div class="bar"><span>125 – 150</span><i style="width:60%"></i><b>28%</b></div>
-    <div class="bar"><span>150 以上</span><i style="width:4%"></i><b>2%</b></div>
-   </div>
-   <p style="font-size:13.5px;margin-top:10px">大部分滑手集中在 100 到 150 之间，离满分还有很大空间，进步路径清晰。</p>
-  </div>
- </div>
- <div class="card" style="margin-top:18px">
-  <h3>用了以后，滑得更好了吗</h3>
-  <p>在 103 位至少有 3 个滑雪日（每天至少 3 趟）的滑手中，<b style="color:#c4f53a">70 位（68%）</b>最近一个滑雪日的平均 Heygo IQ 高于第一个滑雪日，平均从 101.9 提升到 107.3。典型案例：进阶滑手小星按 AI 建议「入弯等一下、别急着换刃」，当天前五趟从 72 分升到 94 分。</p>
+ <div class="grid3" style="margin-top:22px">
+  <div class="card"><h3>用了就进步</h3><p>连续使用 3 个滑雪日以上的用户中，68% 的 Heygo IQ 比第一天更高。进阶滑手小星按 AI 建议「入弯等一下、别急着换刃」，当天前五趟从 72 分升到 94 分；11 月再测，当天又从 86 分升到 118 分。</p></div>
+  <div class="card"><h3>测得准，教练也认</h3><p>CASI、国职、JSBA、IC 教练培训师等专业教练逐趟对照后认可：前后刃不对称、抖动、换刃过快这些问题，Heygo 都能识别出来，和教练平时指出的一致。</p></div>
+  <div class="card"><h3>想一直戴着滑</h3><p>用户反馈最多的是「每趟都想知道下一趟会告诉我什么」：分数、高光和语音点评带来打怪升级的成就感，让人更愿意多滑、更愿意回到雪场。</p></div>
  </div>
 </div></section>
 
@@ -326,6 +342,6 @@ td.up{color:#4c7a0a;font-weight:700}
  <p style="margin-top:16px;font-size:14px">更多原话与截图见「用户反馈原声」页面：heygoedge.github.io/r96338b0698</p>
 </div></section>
 
-<div class="wrap foot">数据来源：Laurent Vanat《2025 International Report on Snow &amp; Mountain Tourism》及 2026 版公开报道；SIA《2023-24 Snow Sports Participation Study》；NSAA / SAM 2024-25 雪季数据；伍斌《2024-2025 中国滑雪产业白皮书》；Whistler、Jackson Hole 官网 2025-26 雪季私教价格；Slopes 官网；Heygo 中国区与国际区正式环境数据（截至 2026-12-04）。</div>
+<div class="wrap foot">数据来源：Laurent Vanat《2025 International Report on Snow &amp; Mountain Tourism》及 2026 版公开报道；SIA《2023-24 Snow Sports Participation Study》；NSAA / SAM 2024-25 雪季数据；伍斌《2024-2025 中国滑雪产业白皮书》；Whistler、Jackson Hole 官网 2025-26 雪季私教价格；Slopes 官网；《中国滑雪产业白皮书》单板用户数据；Heygo 内部数据与用户调研。</div>
 
 </body></html>
